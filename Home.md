@@ -16,3 +16,6 @@ Formation OSD
 -Explore reading several (up to 4?) LTM inputs, extracting data, generate formation OSD information for each pilot
 
 
+
+![](http://i63.tinypic.com/10nvreb.png)
+
