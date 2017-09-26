@@ -19,3 +19,4 @@ Formation OSD
 
 ![](http://i63.tinypic.com/10nvreb.png)
 
+![](http://i65.tinypic.com/260batt.jpg)
