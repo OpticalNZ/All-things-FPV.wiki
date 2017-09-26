@@ -3,6 +3,7 @@ _**Code segments to explore:**_
 **1. Telemetry on aircraft**
 
 1.1 Implementing software FSK modem to iNav: https://github.com/AeroQuad/AeroQuad/blob/master/Libraries/AQ_SoftModem/AQ_SoftModem.h
+https://github.com/KipK/Ghettostation/tree/master/GhettoProxy
 
 **2. Telemetry on ground**
 
