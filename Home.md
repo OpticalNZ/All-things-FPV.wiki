@@ -1,23 +1,17 @@
-Code segments to explore:
+_**Code segments to explore:**_
 
-Implementing software FSK modem to iNav
-https://github.com/AeroQuad/AeroQuad/blob/master/Libraries/AQ_SoftModem/AQ_SoftModem.h
+**Telemetry on aircraft:**
+1. Implementing software FSK modem to iNav: https://github.com/AeroQuad/AeroQuad/blob/master/Libraries/AQ_SoftModem/AQ_SoftModem.h
 
-Serial port reading
--read in LTM telemetry data from FSK modem etc.
+**Telemetry on ground:**
+2. Serial port reading: Read in LTM telemetry data from FSK modem etc.
+3. Potentially decode FSK in software using mark/space measurements from zero crossing data. Possible use of MAX9927 chip to produce robust zero crossing signal
 
-Process LTM data
--extract relevant variables from LTM data
-
-Tracker
--use extracted to determine tracker variables
-
-Ground OSD
--Explore generation of ground generated OSD - look at ShikraOSD code which receives LTM data and generates OSD.
-
-Formation OSD
--Explore reading several (up to 4?) LTM inputs, extracting data, generate formation OSD information for each pilot
-
+**OSD on ground**
+4.1 Process LTM data to extract relevant variables from LTM data
+4.2 Provide output for tracker/servos for antenna pan and tilt
+4.3 Generate Formation OSD overlay -Explore reading several (up to 4?) LTM inputs, extracting data, generate formation OSD information for each pilot
+4.4 General OSD-on-ground overlay generation Ground OSD (look at ShikraOSD code which receives LTM data and generates OSD. https://github.com/ShikOfTheRa/scarab-osd/issues/219
 
 
 ![](http://i63.tinypic.com/10nvreb.png)
