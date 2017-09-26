@@ -1,7 +1,7 @@
 _**Code segments to explore:**_
 
-** 1. Telemetry on aircraft**
-1. Implementing software FSK modem to iNav: https://github.com/AeroQuad/AeroQuad/blob/master/Libraries/AQ_SoftModem/AQ_SoftModem.h
+**1. Telemetry on aircraft**
+1.1 Implementing software FSK modem to iNav: https://github.com/AeroQuad/AeroQuad/blob/master/Libraries/AQ_SoftModem/AQ_SoftModem.h
 
 **2. Telemetry on ground**
 2.1 Serial port reading: Read in LTM telemetry data from FSK modem etc.
