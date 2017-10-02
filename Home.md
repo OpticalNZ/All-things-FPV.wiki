@@ -21,7 +21,7 @@ https://github.com/KipK/Ghettostation/tree/master/GhettoProxy
 
 4.2 Generate Formation OSD overlay -Explore reading several (up to 4?) LTM inputs, extracting data, generate formation OSD information for each pilot
 
-4.3 General OSD-on-ground overlay generation Ground OSD (look at ShikraOSD code which receives LTM data and generates OSD. https://github.com/ShikOfTheRa/scarab-osd/issues/219
+4.3 General OSD-on-ground overlay generation Ground OSD (look at ShikraOSD code which receives LTM data and generates OSD. https://github.com/ShikOfTheRa/scarab-osd/issues/219). Arduino-based OSD generation: https://www.rcgroups.com/forums/showthread.php?1473207-Diy-osd-%28Arduino-and-opensource%29
 
 
 ![](http://i63.tinypic.com/10nvreb.png)
