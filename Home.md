@@ -4,6 +4,7 @@ _**Code segments to explore:**_
 
 1.1 Implementing software FSK modem to iNav: https://github.com/AeroQuad/AeroQuad/blob/master/Libraries/AQ_SoftModem/AQ_SoftModem.h
 https://github.com/KipK/Ghettostation/tree/master/GhettoProxy
+Could also send LTM via FrSky telemetry channel: https://www.rcgroups.com/forums/showthread.php?2964122-u360gts-360%C2%B0-antenna-tracker
 
 **2. Telemetry on ground**
 
